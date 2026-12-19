@@ -1,7 +1,22 @@
 {
+  "permissions": {
+    "ask": [
+      "Edit(*)",
+      "Write(*)"
+    ],
+    "defaultMode": "auto"
+  },
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
+  },
+  "extraKnownMarketplaces": {
+    "weibeld": {
+      "source": {
+        "source": "github",
+        "repo": "weibeld/claude-marketplace"
+      }
+    }
   },
   "spinnerTipsEnabled": false,
   "spinnerVerbs": {
@@ -9,5 +24,7 @@
     "verbs": [
       "Thinking"
     ]
-  }
+  },
+  "editorMode": "vim",
+  "autoCompactEnabled": false
 }
