@@ -21,6 +21,12 @@
   - Bash (not bash)
   - UNIX (not Unix)
 
+## Git commit messages
+
+- Wrap the body at 72 characters (as Vim does for Git commit messages). This is an exception to the rule of writing paragraphs as single unbroken lines
+- Indent the continuation lines of a list item by 2 spaces
+- Don't add a `Co-Authored-By` line
+
 ## Interaction style
 
 - Discuss involved topics with the user first, before proposing to edit files. Only directly propose file edits for trivial issues.
